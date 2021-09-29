@@ -1,1 +1,16 @@
-Under construction 😃 
+# Requeriments:
+
+* [Python](https://www.python.org/): To run the project.
+* [Mysql](https://www.mysql.com/): To store persistent data.
+
+# File composition:
+
+### Main files
+* [bot.py](https://github.com/Kuellar/multi-off/blob/master/bot.py): Core and Discord commands.
+* [db.py](https://github.com/Kuellar/multi-off/blob/master/db.py): Mysql connection and querys/mutation.
+* [osu.py](https://github.com/Kuellar/multi-off/blob/master/osu.py): Osu api communication.
+* [utils.py](https://github.com/Kuellar/multi-off/blob/master/utils.py): Utils methods for everything.
+### Not that important
+* [requirements.txt](https://github.com/Kuellar/multi-off/blob/master/requirements.txt): For python fast start.
+* [multioff.sql](https://github.com/Kuellar/multi-off/blob/master/multioff.sql): Create mysql tables and relations.
+* [database_diagram.JPG](https://github.com/Kuellar/multi-off/blob/master/database_diagram.JPG): Just a diagram of the above.
