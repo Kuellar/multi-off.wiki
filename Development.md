@@ -10,6 +10,7 @@
 * [db.py](https://github.com/Kuellar/multi-off/blob/master/db.py): Mysql connection and querys/mutation.
 * [osu.py](https://github.com/Kuellar/multi-off/blob/master/osu.py): Osu api communication.
 * [utils.py](https://github.com/Kuellar/multi-off/blob/master/utils.py): Utils methods for everything.
+* [.env](https://github.com/Kuellar/multi-off/blob/master/.env.example): Environment variables.
 ### Not that important
 * [requirements.txt](https://github.com/Kuellar/multi-off/blob/master/requirements.txt): For python fast start.
 * [multioff.sql](https://github.com/Kuellar/multi-off/blob/master/multioff.sql): Create mysql tables and relations.
