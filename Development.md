@@ -18,7 +18,7 @@
 
 # Setup
 
-## Create database:
+## Setup database:
 1. [Install](https://dev.mysql.com/downloads/installer/) MySql
 2. [Create a New User](https://www.digitalocean.com/community/tutorials/how-to-create-a-new-user-and-grant-permissions-in-mysql) with ALL PRIVILEGES.
 3. Create database
@@ -27,4 +27,27 @@
     * `USE MultiOff;`
     * Use [multioff.sql](https://github.com/Kuellar/multi-off/blob/master/docs/multioff.sql) commands
 
+## Setup Discord bot:
+1. [Creating a Bot Account](https://discordpy.readthedocs.io/en/stable/discord.html#creating-a-bot-account)
+2. Copy your TOKEN for `.env`
+3. [Inviting Your Bot](https://discordpy.readthedocs.io/en/stable/discord.html#inviting-your-bot) with `Administrator` permission.
 
+## Setup OSU permissions:
+1. Register an OAuth application on your [account settings page](https://osu.ppy.sh/home/account/edit#new-oauth-application).
+2. Copy your ID client and SECRET for `.env`
+
+## Setup Environment Variables (.env):
+1.- Create a [`.env`](https://github.com/Kuellar/multi-off/blob/master/docs/.env.example) file at Root Directory
+```
+DISCORD_TOKEN=...
+db_host=localhost
+db_user=...
+db_password=...
+db_database=multioff
+osu_id=...
+osu_secret=...
+DEBUG=True
+delta_time=-3
+```
+##
+Done :)
